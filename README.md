@@ -48,4 +48,4 @@ In my current role and postgraduate studies, I am deeply focused on:
 - [LinkedIn](https://www.linkedin.com/in/anavm)
 - [Portfolio & Certifications](https://www.linkedin.com/in/anavm/details/projects/)
 
-> *Note: A significant portion of my commercial contributions are in private **Bitbucket** repositories.*
+> *Note: A significant portion of my commercial contributions are in private repositories.*
